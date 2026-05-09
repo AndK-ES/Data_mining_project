@@ -1,0 +1,25 @@
+{
+  "best_params": {
+    "weights": [
+      1,
+      1,
+      1
+    ],
+    "voting": "soft"
+  },
+  "threshold": 0.38,
+  "metrics_valid": {
+    "AUPRC": 0.46195717970806194,
+    "ROC_AUC": 0.841194369000481,
+    "F1": 0.4752866745749308,
+    "Recall": 0.5448776065276518,
+    "Precision": 0.4214586255259467
+  },
+  "estimators": [
+    "lr",
+    "tree",
+    "svm"
+  ],
+  "row_cap": 100000,
+  "timestamp_utc": "2026-02-16T20:17:35.764609+00:00"
+}

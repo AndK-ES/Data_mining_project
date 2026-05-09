@@ -1,0 +1,8 @@
+notebook_as_py/
+__pycache__/
+*.pyc
+venv/
+.env
+
+*.csv
+
